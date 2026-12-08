@@ -1,26 +1,96 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #FBF8F3;
+  --plaster: #F1EBE1;
+  --card: #FFFFFF;
+  --ink: #1C1A17;
+  --muted: #6B6459;
+  --line: rgba(28, 26, 23, 0.10);
+  --spice: #9A2B22;
+  --gold: #C8A86A;
+  --cream: #F4EDE2;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-tajawal), "Tajawal", sans-serif;
+  --font-latin: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-tajawal), "Tajawal", sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-latin {
+  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(
+      to left,
+      rgba(251, 248, 243, 0.85) 0%,
+      rgba(251, 248, 243, 0.72) 42%,
+      rgba(251, 248, 243, 0.15) 75%,
+      rgba(251, 248, 243, 0) 100%
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(251, 248, 243, 0.18) 0%,
+      rgba(251, 248, 243, 0) 35%,
+      rgba(251, 248, 243, 0.22) 100%
+    );
+}
+
+@keyframes catalogFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.catalog-reflow {
+  animation: catalogFadeIn 300ms ease-out both;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
