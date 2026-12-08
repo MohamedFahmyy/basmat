@@ -24,8 +24,8 @@ export const CONTACT = {
   emailHref: "mailto:info@example.com",
   instagramUrl: "https://instagram.com/",
   xUrl: "https://x.com/",
-  developerName: "اسم المطور",
-  developerUrl: "#",
+  developerName: "Mohamed Fahmy",
+  developerUrl: "https://wa.me/201112194828",
 } as const;
 
 export const CATEGORIES: Category[] = [

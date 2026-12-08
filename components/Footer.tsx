@@ -195,7 +195,7 @@ export function Footer() {
           </div>
 
           {/* Bottom hairline row */}
-          <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-[var(--line)] pt-6 text-[0.75rem] text-[var(--muted)] md:flex-row md:items-center">
+          <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-[var(--line)] pt-6 text-[0.75rem] text-[var(--muted)] md:flex-row md:items-center md:pe-[64px]">
             <p>
               © 2026 شركة بسمة الكويت للتجارة العامة والوكالات التجارية. جميع
               الحقوق محفوظة.
@@ -204,7 +204,10 @@ export function Footer() {
               صُنع بواسطة{" "}
               <a
                 href={CONTACT.developerUrl}
-                className="font-medium text-[var(--ink)] underline decoration-[var(--gold)] underline-offset-4 transition-colors duration-200 ease-out hover:text-[var(--spice)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--spice)]"
+                target="_blank"
+                rel="noopener noreferrer"
+                dir="ltr"
+                className="inline-block font-medium text-[var(--ink)] underline decoration-[var(--gold)] underline-offset-4 transition-colors duration-200 ease-out hover:text-[var(--spice)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--spice)]"
               >
                 {CONTACT.developerName}
               </a>
